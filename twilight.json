@@ -2289,7 +2289,7 @@
                 "ar": "ScrollAnimation"
             },
             "icon": "sicon-store",
-            "path": ".Animation.Animationscroll",
+            "path": "home.scroll-animation",
             "fields": [
                 {
                     "type": "static",
