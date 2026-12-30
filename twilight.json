@@ -2281,6 +2281,16 @@
                     "maxLength": 10
                 }
             ]
+        },
+        {
+            "key": "46cd07fc-7d69-483d-b8da-06f7e6ae3ad8",
+            "title": {
+                "en": "ScrollAnimation",
+                "ar": "ScrollAnimation"
+            },
+            "icon": "sicon-store",
+            "path": ".Animation.Animationscroll",
+            "fields": []
         }
     ],
     "support_url": "https://www.youssefhussein.online/",
