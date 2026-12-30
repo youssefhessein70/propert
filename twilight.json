@@ -2290,7 +2290,42 @@
             },
             "icon": "sicon-store",
             "path": ".Animation.Animationscroll",
-            "fields": []
+            "fields": [
+                {
+                    "type": "static",
+                    "format": "title",
+                    "label": "Title",
+                    "value": "اضافة النص الخاص ب الاستوري ليكتمل السكشن ويصبح جاهز للتحريك ",
+                    "variant": "h2",
+                    "icon": "sicon-format-text",
+                    "id": "title"
+                },
+                {
+                    "type": "string",
+                    "format": "image",
+                    "label": "Image",
+                    "description": "اضف صورة منتجك الذي سيتم تحريكة ",
+                    "labelHTML": "",
+                    "placeholder": "e.g. https://hostname.com/image.png",
+                    "icon": "sicon-image",
+                    "value": "",
+                    "required": true,
+                    "id": "imageanimation"
+                },
+                {
+                    "type": "string",
+                    "format": "code",
+                    "label": "Code",
+                    "description": "اضف كودك للتحكم في التصميم كما تريد وعليك بجعلة اجباري حتي يتم تطبيقة ",
+                    "labelHTML": "",
+                    "placeholder": "body { color: green; }",
+                    "icon": "sicon-browser-code",
+                    "value": "",
+                    "required": false,
+                    "id": "code",
+                    "public": true
+                }
+            ]
         }
     ],
     "support_url": "https://www.youssefhussein.online/",
