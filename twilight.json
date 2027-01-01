@@ -2355,6 +2355,22 @@
                     "minLength": 6,
                     "maxLength": 30,
                     "id": "right_title"
+                },
+                {
+                    "type": "number",
+                    "format": "float",
+                    "inputType": "number",
+                    "label": "Number 1",
+                    "description": "",
+                    "labelHTML": "",
+                    "placeholder": "ادخل حجم الخط تجاه اليمين ",
+                    "icon": "sicon-hashtag",
+                    "value": null,
+                    "required": false,
+                    "step": "20",
+                    "minimum": "1",
+                    "maximum": 100,
+                    "id": "right_font_size"
                 }
             ]
         }
