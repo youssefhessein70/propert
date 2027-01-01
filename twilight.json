@@ -2340,6 +2340,21 @@
                     "minimum": "400",
                     "maximum": "8000",
                     "id": "image_height"
+                },
+                {
+                    "type": "string",
+                    "format": "text",
+                    "label": "String",
+                    "description": "",
+                    "labelHTML": "",
+                    "placeholder": "اكتب النص الذي سيظر علي يمين المنتج ",
+                    "icon": "sicon-format-text-alt",
+                    "value": "",
+                    "multilanguage": false,
+                    "required": true,
+                    "minLength": 6,
+                    "maxLength": 30,
+                    "id": "right_title"
                 }
             ]
         }
