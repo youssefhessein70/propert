@@ -2313,17 +2313,16 @@
                     "id": "imageanimation"
                 },
                 {
-                    "type": "string",
-                    "format": "code",
-                    "label": "Code",
-                    "description": "اضف كودك للتحكم في التصميم كما تريد وعليك بجعلة اجباري حتي يتم تطبيقة ",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "Switch",
+                    "description": "لتشغيل وتحسين التعديل علي حركت المنتج  افتح الادوات الاحترافية ",
                     "labelHTML": "",
-                    "placeholder": "body { color: green; }",
-                    "icon": "sicon-browser-code",
-                    "value": "",
+                    "icon": "sicon-toggle-off",
+                    "value": true,
+                    "selected": false,
                     "required": false,
-                    "id": "code",
-                    "public": true
+                    "id": "enable_custom_steps"
                 },
                 {
                     "type": "number",
@@ -2498,6 +2497,19 @@
                     "minimum": "0",
                     "maximum": "200",
                     "id": "step3_rotate"
+                },
+                {
+                    "type": "string",
+                    "format": "code",
+                    "label": "Code",
+                    "description": "اضف كودك للتحكم في التصميم كما تريد وعليك بجعلة اجباري حتي يتم تطبيقة ",
+                    "labelHTML": "",
+                    "placeholder": "body { color: green; }",
+                    "icon": "sicon-browser-code",
+                    "value": "",
+                    "required": false,
+                    "id": "code",
+                    "public": true
                 }
             ]
         }
