@@ -2496,7 +2496,7 @@
                     "required": true,
                     "step": "0",
                     "minimum": "0",
-                    "maximum": "150",
+                    "maximum": "200",
                     "id": "step3_rotate"
                 }
             ]
