@@ -2335,7 +2335,7 @@
                     "placeholder": "ادخل حجم الصور الذي تريده للتحكم في طريقة عرضها ليكون مناسب مع هوية متجرك ",
                     "icon": "sicon-hashtag",
                     "value": null,
-                    "required": false,
+                    "required": true,
                     "step": "400",
                     "minimum": "400",
                     "maximum": "8000",
