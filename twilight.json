@@ -2360,6 +2360,37 @@
                     "type": "number",
                     "format": "float",
                     "inputType": "number",
+                    "label": "Number 1 copy",
+                    "description": "",
+                    "labelHTML": "",
+                    "placeholder": "ادخل حجم الخط تجاه اليمين ",
+                    "icon": "sicon-hashtag",
+                    "value": null,
+                    "required": true,
+                    "step": "20",
+                    "minimum": "1",
+                    "maximum": 100,
+                    "id": "number_1_copy"
+                },
+                {
+                    "type": "string",
+                    "format": "text",
+                    "label": "String copy",
+                    "description": "",
+                    "labelHTML": "",
+                    "placeholder": "اكتب النص الذي سيظر علي شمال  المنتج ",
+                    "icon": "sicon-format-text-alt",
+                    "value": "",
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": 6,
+                    "maxLength": 30,
+                    "id": "left_title"
+                },
+                {
+                    "type": "number",
+                    "format": "float",
+                    "inputType": "number",
                     "label": "Number 1",
                     "description": "",
                     "labelHTML": "",
@@ -2370,7 +2401,7 @@
                     "step": "20",
                     "minimum": "1",
                     "maximum": 100,
-                    "id": "right_font_size"
+                    "id": "left_font_size"
                 }
             ]
         }
