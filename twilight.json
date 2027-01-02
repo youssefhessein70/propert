@@ -2546,7 +2546,7 @@
                     "required": true,
                     "step": "0",
                     "minimum": "0",
-                    "maximum": "8000",
+                    "maximum": "6000",
                     "id": "step3_height"
                 },
                 {
